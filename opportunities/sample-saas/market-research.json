@@ -1,0 +1,14 @@
+{
+  "hasProvenDemand": true,
+  "demandSignal": "go",
+  "competitors": [
+    { "name": "LinearB", "description": "Engineering metrics and workflow automation", "pricing": "$20-40/dev/month" },
+    { "name": "Jellyfish", "description": "Engineering management platform for business alignment", "pricing": "~$30/dev/month (enterprise)" },
+    { "name": "Sleuth", "description": "DORA metrics and deployment tracking", "pricing": "$15-30/dev/month" },
+    { "name": "Pluralsight Flow", "description": "Code analytics and engineering intelligence", "pricing": "$25-38/dev/month" },
+    { "name": "Swarmia", "description": "Engineering productivity platform", "pricing": "$15-25/dev/month" }
+  ],
+  "typicalPricing": { "low": 8, "mid": 20, "high": 40, "model": "subscription" },
+  "marketSize": "~$500M SAM for mid-market engineering analytics tools",
+  "notes": "Strong proven demand with multiple funded competitors. Market is growing but competitive. Opportunity exists in the mid-market segment where enterprise tools are too expensive and complex."
+}

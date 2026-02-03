@@ -1,0 +1,31 @@
+{
+  "startup": {
+    "total": 2850,
+    "items": [
+      { "category": "Legal", "item": "LLC formation", "cost": 500, "notes": "State filing + registered agent" },
+      { "category": "Legal", "item": "Terms of service / privacy policy", "cost": 500, "notes": "Template-based legal docs" },
+      { "category": "Infrastructure", "item": "Domain + SSL", "cost": 50, "notes": "Annual domain registration" },
+      { "category": "Infrastructure", "item": "Initial cloud hosting (3 months)", "cost": 300, "notes": "AWS/Vercel/Railway starter plans" },
+      { "category": "Design", "item": "Logo + basic branding", "cost": 500, "notes": "Freelancer via Fiverr/99designs" },
+      { "category": "Marketing", "item": "Landing page + launch assets", "cost": 500, "notes": "Founder-built with premium template" },
+      { "category": "Tools", "item": "Development tools & licenses", "cost": 500, "notes": "IDE, monitoring, error tracking setup" }
+    ]
+  },
+  "monthly": {
+    "total": 1450,
+    "items": [
+      { "category": "Infrastructure", "item": "Cloud hosting (production)", "cost": 200, "notes": "Scales with usage" },
+      { "category": "Infrastructure", "item": "Database hosting", "cost": 100, "notes": "Managed PostgreSQL" },
+      { "category": "Tools", "item": "SaaS subscriptions", "cost": 250, "notes": "Analytics, error tracking, email, monitoring" },
+      { "category": "Marketing", "item": "Content + SEO tools", "cost": 200, "notes": "SEMrush, ConvertKit, etc." },
+      { "category": "Marketing", "item": "Advertising (initial)", "cost": 300, "notes": "LinkedIn ads, content promotion" },
+      { "category": "Operations", "item": "Accounting software", "cost": 50, "notes": "QuickBooks or similar" },
+      { "category": "Operations", "item": "Business insurance", "cost": 100, "notes": "General liability" },
+      { "category": "Support", "item": "Customer support tools", "cost": 50, "notes": "Intercom starter or similar" },
+      { "category": "Misc", "item": "Contingency", "cost": 200, "notes": "Unexpected costs buffer" }
+    ]
+  },
+  "costSignal": "go",
+  "sixMonthBurn": 11550,
+  "yearThreeSustainability": "Highly sustainable. Monthly costs of $1,450 require ~$1,500 MRR to cover, achievable with 10 team-plan customers averaging 10 developers each."
+}

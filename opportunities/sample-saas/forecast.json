@@ -1,0 +1,49 @@
+{
+  "assumptions": {
+    "pricing": 150,
+    "initialCustomers": 3,
+    "monthlyGrowthRate": 0.10,
+    "churnRate": 0.03,
+    "grossMargin": 0.85
+  },
+  "periods": [
+    {
+      "label": "6 months",
+      "months": 6,
+      "revenue": 1200,
+      "costs": 1450,
+      "profit": -250,
+      "customers": 8,
+      "cumulative": { "revenue": 4950, "costs": 11550, "profit": -6600 }
+    },
+    {
+      "label": "1 year",
+      "months": 12,
+      "revenue": 2700,
+      "costs": 1650,
+      "profit": 1050,
+      "customers": 18,
+      "cumulative": { "revenue": 16200, "costs": 20400, "profit": -4200 }
+    },
+    {
+      "label": "2 years",
+      "months": 24,
+      "revenue": 8400,
+      "costs": 2800,
+      "profit": 5600,
+      "customers": 56,
+      "cumulative": { "revenue": 79200, "costs": 46800, "profit": 32400 }
+    },
+    {
+      "label": "3 years",
+      "months": 36,
+      "revenue": 23400,
+      "costs": 5200,
+      "profit": 18200,
+      "customers": 156,
+      "cumulative": { "revenue": 268800, "costs": 114000, "profit": 154800 }
+    }
+  ],
+  "breakEvenMonth": 10,
+  "forecastSignal": "go"
+}

@@ -1,0 +1,11 @@
+{
+  "overallFit": "go",
+  "differentiator": "Deep domain experience as a former engineering manager who built internal productivity tools, combined with an active presence in the engineering leadership community",
+  "criteria": {
+    "experience": { "signal": "go", "summary": "8 years in software engineering, 3 years as an EM. Built internal engineering metrics tools. Understands buyer persona intimately." },
+    "connections": { "signal": "caution", "summary": "Good network of ~50 engineering managers, but lacks enterprise sales connections and VC relationships. Sufficient for bootstrapped start." },
+    "passion": { "signal": "go", "summary": "Has blogged and spoken about engineering productivity for 2 years. Deeply passionate about the problem space." },
+    "distribution": { "signal": "caution", "summary": "Blog with 5K monthly readers and access to a 2K-member Slack community. Useful but not a strong distribution moat." },
+    "hiringPartners": { "signal": "go", "summary": "Can build initial product solo. Has 2-3 former colleagues interested in joining. Sufficient for first 12-18 months." }
+  }
+}
